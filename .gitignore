@@ -1,4 +1,4 @@
-# File/folder yang TIDAK ikut dikirim ke GitHub
-# Semua folder yang diawali ~ adalah folder pribadi (referensi, pratinjau),
-# cukup disimpan di laptop saja.
+# Files and folders that are NOT pushed to GitHub
+# Every folder starting with ~ is private (references, previews, backups)
+# and stays on this laptop only.
 ~*/
