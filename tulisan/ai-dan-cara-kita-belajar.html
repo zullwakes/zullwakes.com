@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI dan cara kita belajar · Zull Wakes</title>
+  <meta name="description" content="Perjalanan karier, tulisan, dan catatan buku dari Zull Wakes.">
+  <!-- Huruf dari Google Fonts: Inter Tight (judul & menu), Source Serif 4 (bacaan) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="../css/gaya.css">
+  <!-- Dimuat di <head>: bahasa dulu (kamus), lalu tema (memakai kamus untuk teks tombolnya) -->
+  <script src="../js/bahasa.js"></script>
+  <script src="../js/tema.js"></script>
+</head>
+<body data-halaman="artikel" data-akar="../">
+
+  <!-- HEADER: sama di setiap halaman. Kalau mengubah menu, ubah di semua file. -->
+  <header class="atas">
+    <div class="wadah">
+      <a class="logo" href="../index.html">Zull Wakes</a>
+      <nav class="menu" data-teks-label="menu.label" aria-label="Navigasi utama">
+        <!-- Empat tab utama. Teksnya diambil dari kamus (js/bahasa.js),
+             jadi nama tab cukup diganti di sana, bukan di setiap file. -->
+        <a href="../perjalanan.html" data-halaman="perjalanan" data-teks="menu.perjalanan">Perjalanan</a>
+        <a href="../tulisan.html" data-halaman="tulisan" data-teks="menu.tulisan">Tulisan</a>
+        <a href="../buku.html" data-halaman="buku" data-teks="menu.buku">Buku</a>
+        <a href="../tentang.html" data-halaman="kenalan" data-teks="menu.kenalan">Kenalan</a>
+      </nav>
+      <div class="alat">
+        <!-- Tombol bahasa (ID, EN, ...) dibuat otomatis oleh js/bahasa.js -->
+        <div class="pilih-bahasa" id="pilih-bahasa" role="group" data-teks-label="bahasa.label" aria-label="Pilih bahasa"></div>
+        <!-- Tombol mode gelap/terang, diatur oleh js/tema.js -->
+        <button class="tombol-tema" id="tombol-tema" type="button" aria-pressed="false" data-teks-label="tema.label" aria-label="Ganti mode gelap atau terang"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg><span>Gelap</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <!-- Kepala artikel: kategori, judul, ringkasan, penulis & tanggal -->
+      <header class="artikel-kepala">
+        <a class="label" href="../tulisan.html#esai" data-teks="kategori.esai">Esai</a>
+        <h1>AI dan cara kita belajar</h1>
+        <p class="ringkas">Kalau jawaban bisa didapat dalam hitungan detik, apa yang masih perlu kita pelajari sendiri?</p>
+        <div class="meta">Zull Wakes · 30 Oktober 2026</div>
+      </header>
+
+      <!-- Foto sampul (opsional). Hapus tanda komentar untuk memakainya:
+      <figure class="artikel-foto">
+        <img src="../gambar/nama-foto.jpg" alt="Keterangan foto">
+        <figcaption>Keterangan foto.</figcaption>
+      </figure>
+      -->
+
+      <!-- ISI TULISAN: tulis paragrafmu di sini -->
+      <div class="isi">
+        <p>Pertanyaan ini sering muncul di kepala saya akhir-akhir ini. Alat berbasis AI bisa menjawab hampir apa saja. Lalu, untuk apa kita bersusah payah belajar?</p>
+        <p>Jawaban sementara saya: kita tetap perlu belajar, tetapi yang dipelajari bergeser. Bukan lagi menghafal jawaban, melainkan mengajukan pertanyaan yang tepat dan <strong>menilai apakah sebuah jawaban masuk akal</strong>.</p>
+        <h2>Tiga kebiasaan yang saya coba</h2>
+        <ol>
+          <li>Menulis dulu pendapat sendiri sebelum bertanya.</li>
+          <li>Meminta penjelasan, bukan hanya jawaban.</li>
+          <li>Memeriksa ulang satu sumber asli setiap kali.</li>
+        </ol>
+        <p>Saya akan kembali ke topik ini. Rasanya ini salah satu pertanyaan terpenting dekade ini.</p>
+      </div>
+    </article>
+
+    <section class="wadah bagian">
+      <div class="kepala-bagian"><h2 data-teks="tulisan.lain">Tulisan lain</h2></div>
+      <!-- data-file = nama file ini, supaya tidak muncul di daftarnya sendiri -->
+      <ol class="daftar garis-atas" id="tulisan-lain" data-file="ai-dan-cara-kita-belajar.html"></ol>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bawah">
+    <div class="wadah">
+      <p>© <span class="tahun"></span> Zull Wakes</p>
+      <nav aria-label="Footer">
+        <a href="../index.html" data-teks="menu.beranda">Beranda</a>
+        <a href="../perjalanan.html" data-teks="menu.perjalanan">Perjalanan</a>
+        <a href="../tulisan.html" data-teks="menu.tulisan">Tulisan</a>
+        <a href="../buku.html" data-teks="menu.buku">Buku</a>
+        <a href="../tentang.html" data-teks="menu.kenalan">Kenalan</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JavaScript dimuat paling akhir, setelah HTML siap.
+       Urutannya penting: data dulu, baru skrip utama. -->
+  <script src="../js/data-tulisan.js"></script>
+  <script src="../js/utama.js"></script>
+</body>
+</html>

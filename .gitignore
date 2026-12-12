@@ -1,0 +1,4 @@
+# File/folder yang TIDAK ikut dikirim ke GitHub
+# Semua folder yang diawali ~ adalah folder pribadi (referensi, pratinjau),
+# cukup disimpan di laptop saja.
+~*/

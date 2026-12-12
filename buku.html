@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- data-teks: teks ini diganti sesuai bahasa pilihan (lihat js/bahasa.js) -->
+  <title data-teks="judul.buku">Buku · Zull Wakes</title>
+  <meta name="description" content="Perjalanan karier, tulisan, dan catatan buku dari Zull Wakes.">
+  <!-- Huruf dari Google Fonts: Inter Tight (judul & menu), Source Serif 4 (bacaan) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="css/gaya.css">
+  <!-- Dimuat di <head>: bahasa dulu (kamus), lalu tema (memakai kamus untuk teks tombolnya) -->
+  <script src="js/bahasa.js"></script>
+  <script src="js/tema.js"></script>
+</head>
+<body data-halaman="buku" data-akar="">
+
+  <!-- HEADER: sama di setiap halaman. Kalau mengubah menu, ubah di semua file. -->
+  <header class="atas">
+    <div class="wadah">
+      <a class="logo" href="index.html">Zull Wakes</a>
+      <nav class="menu" data-teks-label="menu.label" aria-label="Navigasi utama">
+        <!-- Empat tab utama. Teksnya diambil dari kamus (js/bahasa.js),
+             jadi nama tab cukup diganti di sana, bukan di setiap file. -->
+        <a href="perjalanan.html" data-halaman="perjalanan" data-teks="menu.perjalanan">Perjalanan</a>
+        <a href="tulisan.html" data-halaman="tulisan" data-teks="menu.tulisan">Tulisan</a>
+        <a href="buku.html" data-halaman="buku" data-teks="menu.buku">Buku</a>
+        <a href="tentang.html" data-halaman="kenalan" data-teks="menu.kenalan">Kenalan</a>
+      </nav>
+      <div class="alat">
+        <!-- Tombol bahasa (ID, EN, ...) dibuat otomatis oleh js/bahasa.js -->
+        <div class="pilih-bahasa" id="pilih-bahasa" role="group" data-teks-label="bahasa.label" aria-label="Pilih bahasa"></div>
+        <!-- Tombol mode gelap/terang, diatur oleh js/tema.js -->
+        <button class="tombol-tema" id="tombol-tema" type="button" aria-pressed="false" data-teks-label="tema.label" aria-label="Ganti mode gelap atau terang"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg><span>Gelap</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wadah bagian">
+    <h1 class="judul-halaman" data-teks="menu.buku">Buku</h1>
+    <p class="penjelasan" data-teks="desk.buku">Semua buku yang pernah saya baca, dan review di akhir setiap tahun.</p>
+
+    <!-- Review tahunan: tulisan berkategori 'buku' dari js/data-tulisan.js -->
+    <h2 class="sub-judul" data-teks="buku.review">Review tahunan</h2>
+    <ol class="daftar garis-atas" id="review-tahunan"></ol>
+
+    <!-- Rak buku per tahun: dibuat dari js/data-buku.js -->
+    <h2 class="sub-judul" data-teks="buku.rak">Rak buku</h2>
+    <div id="rak-buku"></div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bawah">
+    <div class="wadah">
+      <p>© <span class="tahun"></span> Zull Wakes</p>
+      <nav aria-label="Footer">
+        <a href="index.html" data-teks="menu.beranda">Beranda</a>
+        <a href="perjalanan.html" data-teks="menu.perjalanan">Perjalanan</a>
+        <a href="tulisan.html" data-teks="menu.tulisan">Tulisan</a>
+        <a href="buku.html" data-teks="menu.buku">Buku</a>
+        <a href="tentang.html" data-teks="menu.kenalan">Kenalan</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JavaScript dimuat paling akhir, setelah HTML siap.
+       Urutannya penting: data dulu, baru skrip utama. -->
+  <script src="js/data-tulisan.js"></script>
+  <script src="js/data-buku.js"></script>
+  <script src="js/utama.js"></script>
+</body>
+</html>
